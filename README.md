@@ -2,8 +2,7 @@
 
 A sleek, modern, and responsive web application that allows users to generate high-quality QR codes instantly from any text or URL. Built with a focus on clean UI/UX principles and real-time feedback.
 
-**Live Demo:** [https://calculator1572.netlify.app/](https://calculator1572.netlify.app/)
-
+**🚀 Live Demo:** [https://generate-qr-code-frost.netlify.app/](https://generate-qr-code-frost.netlify.app/)
 ---
 
 ## ✨ Features
