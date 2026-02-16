@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QRCode</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h2>QR Generator</h2>
+        <p>Transform your links into scanable codes instantly.</p>
+      </header>
+
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="inputText"
+          placeholder="Paste URL or type text..."
+        />
+        <span class="focus-border"></span>
+      </div>
+
+      <div id="img-box" class="">
+        <img src="" alt="QR Code" id="qrCodeImage" />
+      </div>
+
+      <button id="generateBtn">Generate QR Code</button>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
